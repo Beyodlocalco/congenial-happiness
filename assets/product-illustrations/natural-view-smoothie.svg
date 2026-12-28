@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 160" role="img" aria-label="Illustration of a fresh green smoothie">
+  <ellipse cx="110" cy="141" rx="52" ry="9" fill="#193328" opacity=".12"/>
+  <path d="M112 28 137 7" stroke="#536b55" stroke-width="6" stroke-linecap="round"/>
+  <path d="M67 34h86l-9 99c-1 7-6 11-13 11H89c-7 0-12-4-13-11l-9-99Z" fill="#f5f0e5" opacity=".9"/>
+  <path d="M75 54h70l-8 77H83l-8-77Z" fill="#9eac82"/>
+  <path d="M75 54h70l-2 14H77l-2-14Z" fill="#bbc79d"/>
+  <path d="M63 32h94v10H63z" fill="#d7cbb4"/>
+  <path d="M70 27c20-8 60-8 80 0v8H70z" fill="#f2e9d7"/>
+  <path d="M120 105c-18-13-20-26-9-34 12 7 18 21 9 34Z" fill="#566f53"/>
+  <path d="M120 104c14-21 27-23 34-12-5 13-19 21-34 12Z" fill="#708864"/>
+  <path d="M121 103 137 83" stroke="#e4e9d6" stroke-width="2"/>
+  <circle cx="94" cy="85" r="3" fill="#e8e7d0"/><circle cx="103" cy="112" r="3" fill="#e8e7d0"/>
+</svg>
