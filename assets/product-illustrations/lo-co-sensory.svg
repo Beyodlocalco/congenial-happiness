@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-labelledby="title desc">
+  <title id="title">Sensory play kit illustration</title>
+  <desc id="desc">Colorful tactile shapes and a small play tray on a bright cream background.</desc>
+  <rect width="640" height="480" rx="32" fill="#f5f1e6"/>
+  <circle cx="512" cy="112" r="72" fill="#d8ff3e"/>
+  <circle cx="126" cy="366" r="78" fill="#ff7558"/>
+  <rect x="122" y="165" width="396" height="194" rx="30" fill="#4f55f6"/>
+  <rect x="145" y="188" width="350" height="148" rx="22" fill="#fffdf6"/>
+  <path d="M184 285c0-30 23-53 53-53s53 23 53 53v28H184z" fill="#ff7558"/>
+  <circle cx="360" cy="245" r="30" fill="#d8ff3e"/>
+  <circle cx="420" cy="280" r="23" fill="#a9d9cf"/>
+  <path d="M325 305c0-21 17-38 38-38s38 17 38 38v12h-76z" fill="#1e5140"/>
+  <path d="M174 143h290" stroke="#183c30" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="220" cy="136" r="20" fill="#ff7558" stroke="#183c30" stroke-width="7"/>
+  <circle cx="286" cy="136" r="20" fill="#d8ff3e" stroke="#183c30" stroke-width="7"/>
+  <circle cx="352" cy="136" r="20" fill="#4f55f6" stroke="#183c30" stroke-width="7"/>
+  <circle cx="418" cy="136" r="20" fill="#a9d9cf" stroke="#183c30" stroke-width="7"/>
+  <path d="M192 390h254" stroke="#183c30" stroke-width="5" stroke-linecap="round" opacity=".18"/>
+  <text x="320" y="431" text-anchor="middle" fill="#183c30" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="4">PLAY · TOUCH · DISCOVER</text>
+</svg>

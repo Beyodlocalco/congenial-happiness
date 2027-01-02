@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 300" role="img" aria-label="Original illustration of a Pitaya Bloom sorbet bowl">
+<ellipse cx="180" cy="260" rx="106" ry="15" fill="#3f352d" opacity=".12"/>
+<path d="M75 137h210l-24 94c-4 16-16 25-33 25h-96c-17 0-29-9-33-25l-24-94Z" fill="#fff5e9" stroke="#584137" stroke-width="5"/>
+<path d="M85 145h190l-20 72c-3 12-11 18-23 18h-104c-12 0-20-6-23-18l-20-72Z" fill="#d95e88"/>
+<path d="M80 132c44-29 155-29 200 0v22H80v-22Z" fill="#fff1df" stroke="#584137" stroke-width="5"/>
+<path d="M105 136c16-25 36-27 51-14-14 18-34 23-51 14Z" fill="#e9a84c"/><path d="M160 133c18-31 40-32 53-17-15 22-34 28-53 17Z" fill="#f6ca69"/><path d="M212 136c18-25 37-23 49-8-17 18-32 20-49 8Z" fill="#e990ae"/>
+<circle cx="124" cy="168" r="5" fill="#fff0da"/><circle cx="152" cy="190" r="5" fill="#fff0da"/><circle cx="192" cy="166" r="5" fill="#fff0da"/><circle cx="226" cy="194" r="5" fill="#fff0da"/><circle cx="245" cy="165" r="5" fill="#fff0da"/>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 300" role="img" aria-label="Original illustration of a Mango Tango smoothie">
+<ellipse cx="180" cy="270" rx="95" ry="15" fill="#3f352d" opacity=".12"/>
+<path d="M200 56 245 20" stroke="#74452d" stroke-width="10" stroke-linecap="round"/>
+<path d="M92 88h176l-20 155c-2 16-11 24-26 24h-84c-15 0-24-8-26-24L92 88Z" fill="#fff7e7" stroke="#593e2f" stroke-width="5"/>
+<path d="M104 124h152l-14 113H118l-14-113Z" fill="#f1a43b"/>
+<path d="M104 124h152l-3 24H107l-3-24Z" fill="#ffd16e"/>
+<path d="M84 82c34-17 158-17 192 0v20H84V82Z" fill="#fff2d9" stroke="#593e2f" stroke-width="5"/>
+<circle cx="137" cy="175" r="9" fill="#ffe09a"/><circle cx="183" cy="205" r="7" fill="#ffe09a"/><circle cx="220" cy="169" r="8" fill="#ffe09a"/>
+<path d="M135 66c30-33 64-30 81-11-21 28-56 38-81 11Z" fill="#d97947"/><path d="M139 68c20-21 41-24 60-16" fill="none" stroke="#f7c16b" stroke-width="5" stroke-linecap="round"/>
+</svg>

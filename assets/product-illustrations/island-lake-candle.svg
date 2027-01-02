@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-labelledby="title desc">
+  <title id="title">Hand-poured candle illustration</title>
+  <desc id="desc">A warm coral candle jar with a bright flame and botanical accents.</desc>
+  <rect width="640" height="480" rx="32" fill="#eef0e3"/>
+  <circle cx="512" cy="116" r="86" fill="#d8ff3e"/>
+  <path d="M89 375c58-93 94-104 144-56M88 377c52-27 88-26 136-8" fill="none" stroke="#4f55f6" stroke-width="12" stroke-linecap="round"/>
+  <path d="M121 327c4-46 22-72 50-92 2 41-9 67-50 92M165 341c18-45 43-63 76-71-12 37-34 58-76 71" fill="#a5c76e" stroke="#183c30" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M320 121c-24 35-35 58-35 81 0 24 15 41 35 41s35-17 35-41c0-23-11-46-35-81z" fill="#ff7558" stroke="#183c30" stroke-width="7"/>
+  <path d="M320 166c-10 15-15 26-15 36 0 11 6 18 15 18s15-7 15-18c0-10-5-21-15-36z" fill="#fff4b0"/>
+  <rect x="223" y="227" width="194" height="164" rx="25" fill="#ff7558" stroke="#183c30" stroke-width="8"/>
+  <path d="M244 250h152v116H244z" fill="#fffdf6"/>
+  <path d="M320 227v-10" stroke="#183c30" stroke-width="8" stroke-linecap="round"/>
+  <text x="320" y="297" text-anchor="middle" fill="#183c30" font-family="Georgia, serif" font-size="27">island lake</text>
+  <text x="320" y="326" text-anchor="middle" fill="#4f55f6" font-family="Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="3">CANDLE CO.</text>
+  <path d="M460 348c24-41 44-54 74-63-7 35-28 55-74 63M456 372c36-19 64-20 95-12-22 25-49 31-95 12" fill="#a5c76e" stroke="#183c30" stroke-width="5" stroke-linejoin="round"/>
+  <ellipse cx="320" cy="409" rx="146" ry="15" fill="#183c30" opacity=".12"/>
+</svg>
