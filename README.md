@@ -16,17 +16,20 @@ Open `index.html` in a browser, or serve this folder with any local static file 
 - `CNAME`, `sitemap.xml`: custom-domain and search-indexing files for publishing.
 - `assets/beyond-local-logo.png`: original supplied brand art.
 - `assets/beyond-local-wordmark.png`: header-ready crop of the supplied logo.
-- `assets/product-photos/`: approved EverBowl and TSF Skincare business photos. Other listings use original illustrations.
+- `assets/product-photos/`: approved EverBowl and TSF Skincare photos plus photos sourced from the official websites of Beyond Juicery + Eatery, Natural View Market, Lo & Co. Sensory, and Island Lake Candle Co.
 
 The featured item suggestions are editorial recommendations, not participating storefronts or a shared catalog. Each external link goes to the business for current details and ordering. No inventory, pricing, cart, or checkout is connected to Beyond Local.
 
 ### Product photo sources
 
-The EverBowl and TSF Skincare product photos in the site were approved for this Beyond Local feature by the business owner. Keep those images within the permissions that were granted. Natural View Market, Beyond Juicery + Eatery, Twin Scents Candle Co., Lo & Co. Sensory, and Island Lake Candle Co. are represented with original illustrations rather than business logos or product photos.
+The EverBowl and TSF Skincare product photos in the site were approved for this Beyond Local feature by the business owner. The four newly added business photos come from each business's official website, with permission reported by the user. Keep all photos within the permissions that were granted. The photos are used to illustrate local discoveries and do not imply a formal partnership.
 
 - EverBowl photos are from its official website; current location details and ordering are handled by EverBowl.
 - TSF Skincare’s Deep Healing Serum photo is from its official product page.
-- The candle and sensory illustrations are original artwork created for this site and are not business brand marks.
+- Beyond Juicery + Eatery smoothie and bowl photos are from its official website.
+- Natural View Market’s storefront photo is from its official website.
+- Lo & Co. Sensory’s Turtle Sandbox Kinetic Sand Kit photo is from its official product page.
+- Island Lake Candle Co.’s candle photo is from its official website.
 
 These are editorial local discoveries, not connected storefronts or confirmed partnerships. Visitors should check current products, prices, and availability through each business.
 
@@ -68,11 +71,11 @@ No domain or hosting purchase is part of this project.
 - Policies identify the brand, domain, Brighton location, and Instagram contact. The operator’s legal name and business mailing address are not supplied; do not invent these. They may be needed for certain legal notices and future commerce.
 - No review/testimonial section or fabricated customer claims are included.
 - Accessibility improvements include skip links, keyboard focus, labels, descriptive alt text, contrast improvements, and reduced-motion handling. These are implementation steps, not an accessibility audit or compliance guarantee.
-- The EverBowl and TSF Skincare photos should be used only within the permissions granted. Keep a record of approvals and remove or replace either image if permission is limited or withdrawn.
+- Business photos should be used only within the permissions granted. Keep a record of approvals and remove or replace a photo if permission is limited or withdrawn.
 
 ## Before launch
 
-- Confirm each business listing before presenting it as an official Beyond Local partnership. Lo & Co. Sensory still needs a direct business link, location, and details confirmation.
+- Confirm each business listing before presenting it as an official Beyond Local partnership; these listings are editorial local discoveries.
 - Decide how applications should reach you. The current form copies text for an Instagram message to `@beyondlocal.co`, without sending it automatically.
 - The Instagram links point to `@beyondlocal.co`; the site does not include a live Instagram embed.
 - Set up privacy, terms, accessibility, refund, shipping/pickup, tax, and merchant policies before accepting orders.
@@ -80,6 +83,6 @@ No domain or hosting purchase is part of this project.
 
 ## Current refresh
 
-The homepage and Discover page now feature Beyond Juicery + Eatery, Natural View Market, Lo & Co. Sensory, and Island Lake Candle Co. The Discover page also includes a business directory for the existing local picks. Lo & Co. Sensory is labeled as an early discovery because its direct site, location, and product details still need confirmation. The new candle and sensory illustrations are original artwork; they do not use business logos or product photos.
+The homepage and Discover page now feature Beyond Juicery + Eatery, Natural View Market, Lo & Co. Sensory, and Island Lake Candle Co. The Discover page also includes a business directory for the existing local picks. New business photos are sourced from the businesses’ official websites and describe products or storefronts without implying a formal partnership.
 
 The visual system now uses forest green with electric chartreuse, cobalt, and coral accents, responsive layouts, accessible focus states, and reduced-motion support. The site remains a static discovery directory with links out to each business; it does not collect orders or operate a shared checkout.
