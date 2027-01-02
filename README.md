@@ -8,28 +8,27 @@ Open `index.html` in a browser, or serve this folder with any local static file 
 
 ## What’s here
 
-- `index.html`: editorial homepage, mood-led local finds, Instagram profile links, and business invitation.
-- `shop.html`: search and category filters for local item suggestions, with direct links to each business’s own menu or shop.
+- `index.html`: vivid homepage, local finds, directory preview, Instagram profile link, and business invitation.
+- `shop.html`: searchable local picks, category filters, and a seven-business directory with direct links where available.
 - `about.html`: Beyond Local story and values.
 - `apply.html`: minimal business introduction form. It requires explicit acknowledgement before trying to copy details to the applicant’s clipboard; it does not transmit or retain form data.
 - `styles.css`, `script.js`: shared responsive styling and small front-end interactions.
 - `CNAME`, `sitemap.xml`: custom-domain and search-indexing files for publishing.
 - `assets/beyond-local-logo.png`: original supplied brand art.
 - `assets/beyond-local-wordmark.png`: header-ready crop of the supplied logo.
-- `assets/product-photos/`: business product photos used for the three confirmed features; the Natural View smoothie uses an original illustration because image-use permission was not confirmed.
+- `assets/product-photos/`: approved EverBowl and TSF Skincare business photos. Other listings use original illustrations.
 
 The featured item suggestions are editorial recommendations, not participating storefronts or a shared catalog. Each external link goes to the business for current details and ordering. No inventory, pricing, cart, or checkout is connected to Beyond Local.
 
 ### Product photo sources
 
-Product photo permissions were confirmed by the owner for EverBowl, Twin Scents Candle Co., and TSF Skincare for this Beyond Local feature. The images are stored locally; they are not hosted from the businesses’ servers. Keep the confirmation and follow any scope or duration the businesses specified. The Natural View Market photo is not included because permission was not confirmed.
+The EverBowl and TSF Skincare product photos in the site were approved for this Beyond Local feature by the business owner. Keep those images within the permissions that were granted. Natural View Market, Beyond Juicery + Eatery, Twin Scents Candle Co., Lo & Co. Sensory, and Island Lake Candle Co. are represented with original illustrations rather than business logos or product photos.
 
-- EverBowl bowl and pitaya product: EverBowl's official website imagery; item links lead to its Brighton page.
-- Natural View Market berry smoothie: original illustration; no business photo is used without confirmed permission.
-- Applewood Fillies candle: Twin Scents Candle Co.'s official product photo.
-- Deep Healing Serum: TSF Skincare's official product photo.
+- EverBowl photos are from its official website; current location details and ordering are handled by EverBowl.
+- TSF Skincare’s Deep Healing Serum photo is from its official product page.
+- The candle and sensory illustrations are original artwork created for this site and are not business brand marks.
 
-The items from EverBowl, Twin Scents Candle Co., and TSF Skincare are marked approved to feature based on the owner’s confirmations. Natural View Market remains an editorial local pick until its confirmation status is provided. None of these businesses are connected storefronts; visitors should confirm current availability through each business.
+These are editorial local discoveries, not connected storefronts or confirmed partnerships. Visitors should check current products, prices, and availability through each business.
 
 ## Publishing without a hosting subscription
 
@@ -69,12 +68,18 @@ No domain or hosting purchase is part of this project.
 - Policies identify the brand, domain, Brighton location, and Instagram contact. The operator’s legal name and business mailing address are not supplied; do not invent these. They may be needed for certain legal notices and future commerce.
 - No review/testimonial section or fabricated customer claims are included.
 - Accessibility improvements include skip links, keyboard focus, labels, descriptive alt text, contrast improvements, and reduced-motion handling. These are implementation steps, not an accessibility audit or compliance guarantee.
-- Product images from the three confirmed businesses should be used only within the permission they granted. Keep a record of approvals and remove or replace images if permission is limited or withdrawn.
+- The EverBowl and TSF Skincare photos should be used only within the permissions granted. Keep a record of approvals and remove or replace either image if permission is limited or withdrawn.
 
 ## Before launch
 
-- Confirm each featured recommendation with the business before presenting it as an official Beyond Local partnership or listing.
+- Confirm each business listing before presenting it as an official Beyond Local partnership. Lo & Co. Sensory still needs a direct business link, location, and details confirmation.
 - Decide how applications should reach you. The current form copies text for an Instagram message to `@beyondlocal.co`, without sending it automatically.
-- Replace the sample social tiles with real posts or photos. The Instagram links already point to `@beyondlocal.co`; live Instagram embeds generally need a supported embed/API setup.
+- The Instagram links point to `@beyondlocal.co`; the site does not include a live Instagram embed.
 - Set up privacy, terms, accessibility, refund, shipping/pickup, tax, and merchant policies before accepting orders.
 - Add customer accounts, cart, checkout, subscriptions, and sales commissions only after selecting and approving the required services and fee model.
+
+## Current refresh
+
+The homepage and Discover page now feature Beyond Juicery + Eatery, Natural View Market, Lo & Co. Sensory, and Island Lake Candle Co. The Discover page also includes a business directory for the existing local picks. Lo & Co. Sensory is labeled as an early discovery because its direct site, location, and product details still need confirmation. The new candle and sensory illustrations are original artwork; they do not use business logos or product photos.
+
+The visual system now uses forest green with electric chartreuse, cobalt, and coral accents, responsive layouts, accessible focus states, and reduced-motion support. The site remains a static discovery directory with links out to each business; it does not collect orders or operate a shared checkout.

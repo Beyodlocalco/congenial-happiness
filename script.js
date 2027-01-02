@@ -43,6 +43,7 @@
       if (number) number.textContent = String(index + 1).padStart(2, '0');
     });
     const noResults = document.querySelector('#no-results');
+    const resultsCount = document.querySelector('#results-count');
     const params = new URLSearchParams(location.search);
     let activeFilter = params.get('category') || 'all';
     const normalize = value => value.toLowerCase().trim();
@@ -56,7 +57,12 @@
       });
       stores.forEach(store => { store.hidden = !!query && !normalize(store.textContent + ' ' + store.dataset.search).includes(query); });
       if (noResults) noResults.hidden = shown !== 0;
-      chips.forEach(chip => chip.classList.toggle('active', chip.dataset.filter === activeFilter));
+      if (resultsCount) resultsCount.textContent = `${shown} ${shown === 1 ? 'local find' : 'local finds'}`;
+      chips.forEach(chip => {
+        const selected = chip.dataset.filter === activeFilter;
+        chip.classList.toggle('active', selected);
+        chip.setAttribute('aria-pressed', String(selected));
+      });
     }
     chips.forEach(chip => chip.addEventListener('click', () => { activeFilter = chip.dataset.filter; update(); }));
     search.addEventListener('input', update);
